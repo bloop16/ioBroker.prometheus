@@ -148,7 +148,7 @@ Older changes can be found in [CHANGELOG_OLD.md](CHANGELOG_OLD.md).
 ## License
 MIT License
 
-Copyright (c) 2026 Martin Rauscher <bloop16@hotmail.com>
+Copyright (c) 2026-2027 Martin Rauscher <bloop16@hotmail.com>
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
